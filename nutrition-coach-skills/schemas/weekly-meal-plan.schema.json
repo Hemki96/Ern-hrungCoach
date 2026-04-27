@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WeeklyMealPlan",
+  "type": "object",
+  "required": ["week_goal", "days"],
+  "properties": {
+    "week_goal": { "type": "string" },
+    "days": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "required": ["weekday", "day_type", "meals"],
+        "properties": {
+          "weekday": { "type": "string" },
+          "day_type": { "type": "string", "enum": ["training", "rest"] },
+          "training_note": { "type": "string" },
+          "meals": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "meal_prep_notes": { "type": "array", "items": { "type": "string" } },
+    "shopping_list_summary": { "type": "array", "items": { "type": "string" } }
+  }
+}

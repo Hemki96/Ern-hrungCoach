@@ -1,0 +1,13 @@
+# Beispiel: Ernährungsprofil
+- Alter: 35
+- Größe: 183 cm
+- Gewicht: 82 kg
+- Hauptziel: Körperfett reduzieren, Leistungsfähigkeit erhalten
+- Sport: Radsport + Krafttraining
+- Trainingshäufigkeit: 4-5/Woche
+- Ernährungsform: keine spezielle
+- Kochzeit: max. 30 Minuten pro Mahlzeit
+- Alltag: Vollzeitjob, meist Büro
+- Vorlieben: Reisgerichte, Eier, Joghurt, Beeren
+- Abneigungen: Innereien
+- Allergien/Unverträglichkeiten: keine bekannt

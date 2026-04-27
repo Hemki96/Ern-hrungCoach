@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NutritionGoal",
+  "type": "object",
+  "required": ["goal_type", "time_horizon_weeks", "priority"],
+  "properties": {
+    "goal_type": {
+      "type": "string",
+      "enum": [
+        "gewichtsreduktion",
+        "muskelaufbau",
+        "gewicht_halten",
+        "leistungssteigerung",
+        "regeneration",
+        "alltagsernaehrung",
+        "mehr_energie",
+        "mahlzeitenstruktur",
+        "wettkampfvorbereitung",
+        "vertraeglichkeit",
+        "veg_optimierung",
+        "meal_prep",
+        "heisshunger_reduktion",
+        "protein_verbesserung",
+        "kh_strategie_sport"
+      ]
+    },
+    "goal_statement": { "type": "string" },
+    "time_horizon_weeks": { "type": "integer", "minimum": 1 },
+    "priority": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "success_metrics": { "type": "array", "items": { "type": "string" } },
+    "constraints": { "type": "array", "items": { "type": "string" } }
+  }
+}
