@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MealPlanRequest",
+  "type": "object",
+  "required": ["plan_type", "goal", "daily_calorie_target", "macro_targets"],
+  "properties": {
+    "plan_type": { "type": "string", "enum": ["daily", "weekly"] },
+    "goal": { "type": "string" },
+    "daily_calorie_target": { "type": "integer" },
+    "macro_targets": {
+      "type": "object",
+      "required": ["protein_g", "carbs_g", "fat_g"],
+      "properties": {
+        "protein_g": { "type": "number" },
+        "carbs_g": { "type": "number" },
+        "fat_g": { "type": "number" }
+      }
+    },
+    "meals_per_day": { "type": "integer", "minimum": 2, "maximum": 8 },
+    "diet_style": { "type": "string" },
+    "allergies": { "type": "array", "items": { "type": "string" } },
+    "intolerances": { "type": "array", "items": { "type": "string" } },
+    "training_days": { "type": "array", "items": { "type": "string" } },
+    "cook_time_limit_min": { "type": "integer" }
+  }
+}

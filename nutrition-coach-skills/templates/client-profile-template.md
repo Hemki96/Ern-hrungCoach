@@ -1,0 +1,30 @@
+# Template: Ernährungsprofil
+- Name (optional):
+- Alter:
+- Geschlecht (optional):
+- Größe (cm):
+- Gewicht (kg):
+- Zielgewicht (optional):
+- Aktivitätslevel:
+- Sportart:
+- Training/Woche:
+- Dauer/Einheit:
+- Intensität:
+- Hauptziel:
+- Zeithorizont:
+- Beruflicher Alltag:
+- Mahlzeiten pro Tag:
+- Ernährungsform:
+- Vorlieben:
+- Abneigungen:
+- Allergien:
+- Unverträglichkeiten:
+- Medizinische Einschränkungen (optional):
+- Supplements (optional):
+- Kochzeit pro Tag:
+- Budget:
+- Essenszeiten:
+- Hunger-/Sättigungsmuster:
+- Bisherige Ernährungsprobleme:
+- Schlafqualität (optional):
+- Stresslevel (optional):

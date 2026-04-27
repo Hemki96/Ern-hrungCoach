@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NutritionFeedback",
+  "type": "object",
+  "required": ["summary", "strengths", "main_lever", "next_action", "observation_hint"],
+  "properties": {
+    "summary": { "type": "string" },
+    "strengths": { "type": "array", "items": { "type": "string" } },
+    "main_lever": { "type": "string" },
+    "next_action": { "type": "string" },
+    "observation_hint": { "type": "string" },
+    "tone": { "type": "string", "enum": ["sachlich", "motivierend", "praxisnah"] }
+  }
+}
